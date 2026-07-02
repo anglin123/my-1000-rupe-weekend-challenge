@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(230, 25%, 10%); /* Deep ocean blue / moody black */
+  --color-foreground: hsl(45, 30%, 95%); /* Soft cream white */
+  
+  --color-sunset-orange: hsl(24, 95%, 60%);
+  --color-ocean-blue: hsl(215, 40%, 20%);
+  --color-beige-sand: hsl(35, 30%, 85%);
+  --color-glowing-gold: hsl(45, 90%, 65%);
+  --color-moody-black: hsl(220, 30%, 8%);
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(251, 191, 36, 0.4);
+  }
+  
+  .glass-panel {
+    background-color: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
